@@ -1,0 +1,12 @@
+{
+  "nearest_site": {
+    "prefix": "nearest_site",
+    "body": "nearest_site(${1:xs}, ${2:ys}, ${3:x}, ${4:y})",
+    "description": "Nearest Site \u00b7 Find the first closest planar site by squared Euclidean distance. Return minus one for empty or mismatched coordinate arrays."
+  },
+  "Import nearest_site": {
+    "prefix": "use_nearest_site",
+    "body": "use vendor::nearest_site::nearest_site;",
+    "description": "Import the installed Nearest Site module"
+  }
+}
