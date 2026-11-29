@@ -6,6 +6,9 @@ Find the first closest planar site by squared Euclidean distance. Return minus o
 
 Geometry, maps and layout · library · 0.1.1
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-nearest-site](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-nearest-site.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-nearest-site)
+
 ## Function
 
 ```blyx
